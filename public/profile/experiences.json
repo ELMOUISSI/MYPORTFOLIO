@@ -1,0 +1,69 @@
+{
+  "experiences": [
+    {
+      "title": "IT Help Desk - Support Technique SI ",
+      "subtitle": "Label'Vie Groupe",
+      "workType": "Full-time",
+      "workDescription": [
+        "Assurer le support technique aux utilisateurs en présentiel et à distance.",
+        "Diagnostiquer et résoudre les incidents matériels et logiciels.",
+        "Contribuer à l'amélioration continue des outils informatiques internes."
+      ],
+      "dateText": "Feb 2025 – Présent"
+    },
+    {
+      "title": "Développeur Fullstack",
+      "subtitle": "DIGITECH",
+      "workType": "Freelance",
+      "workDescription": [
+        "Création d’interfaces utilisateurs responsives avec **Next.js**, **Tailwind CSS** et **React Components**.",
+        "Intégration d’APIs et de thèmes personnalisés.",
+        "Travail en méthodologie Agile avec ClickUp et Discord."
+      ],
+      "dateText": "Dec 2024 – Feb 2025"
+    },
+    {
+      "title": "Développeur Fullstack / Support IT",
+      "subtitle": "MDCALLCENTER",
+      "workType": "Stage",
+      "workDescription": [
+        "Amélioration d'une application Laravel existante pour optimiser la sécurité et la performance.",
+        "Intégration de l'API Zoom pour la gestion des réunions.",
+        "Création d'un site interactif avec React.js."
+      ],
+      "dateText": "Juil 2024 – Août 2024"
+    },
+    {
+      "title": "Stage Support IT",
+      "subtitle": "SEWS",
+      "workType": "Stage",
+      "workDescription": [
+        "Assistance aux utilisateurs et maintenance du matériel informatique.",
+        "Installation et configuration des OS et réseaux.",
+        "Sensibilisation des utilisateurs à la sécurité informatique."
+      ],
+      "dateText": "Juil 2024"
+    },
+    {
+      "title": "Développeur Fullstack (Stage PFE)",
+      "subtitle": "TudioDev",
+      "workType": "Stage",
+      "workDescription": [
+        "Développement d'une application Laravel avec intégration de template HTML/CSS.",
+        "Création de site WordPress avec Elementor.",
+        "Conception et gestion de bases de données MySQL."
+      ],
+      "dateText": "Mai 2024 – Juil 2024"
+    },
+    {
+      "title": "Formateur Robotique & Programmation",
+      "subtitle": "Programme AWRACH",
+      "workType": "Contractuel",
+      "workDescription": [
+        "Formation d’enfants à la programmation et robotique.",
+        "Réparation et maintenance de matériel audiovisuel scolaire."
+      ],
+      "dateText": "Sept 2023 – Déc 2023"
+    }
+  ]
+}

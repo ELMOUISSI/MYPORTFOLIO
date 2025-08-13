@@ -1,0 +1,24 @@
+{
+  "social": [
+    {
+      "network": "linkedin",
+      "href": "https://www.linkedin.com/in/mohammed-el-mouissi-604931267/" 
+    },
+    {
+      "network": "github",
+      "href": "https://github.com/elmouissi" 
+    },
+    {
+      "network": "email",
+      "href": "mailto:elmouissimohammed1@gmail.com"
+    },
+    {
+      "network": "website",
+      "href": "https://elmouissi.wuaze.com/"
+    },
+    {
+      "network": "phone",
+      "href": "tel:+212640283747"
+    }
+  ]
+}

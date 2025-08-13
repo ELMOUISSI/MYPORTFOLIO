@@ -1,0 +1,32 @@
+{
+  "projects": [
+    {
+      "image": "images/projects/mdc-laravel-react.png",
+      "title": "Application de visioconférence & support client",
+      "bodyText": "- Application web développée avec **Laravel** pour la gestion des clients.\n- Intégration de l'API **Zoom** pour la gestion des réunions.\n- Création d’une interface utilisateur en **React.js**.",
+      "links": [],
+      "tags": ["Laravel", "React.js", "API Integration", "Zoom"]
+    },
+    {
+      "image": "images/projects/digitech-interface.png",
+      "title": "Interface Web Personnalisée",
+      "bodyText": "- Développement d'interfaces avec **Next.js** et **Tailwind CSS**.\n- Intégration d’APIs externes pour consommation dynamique.\n- Travail collaboratif avec ClickUp et Discord en mode **Agile**.",
+      "links": [],
+      "tags": ["Next.js", "Tailwind CSS", "React", "APIs", "Agile"]
+    },
+    {
+      "image": "images/projects/tudiodev-pfe.png",
+      "title": "Projet de Fin d’Études – Application Laravel",
+      "bodyText": "- Création d'une application web avec **Laravel** en intégrant un template **HTML/CSS**.\n- Conception et gestion de **base de données MySQL**.\n- Développement de site WordPress avec **Elementor**.",
+      "links": [],
+      "tags": ["Laravel", "HTML", "CSS", "MySQL", "WordPress", "Elementor"]
+    },
+    {
+      "image": "images/projects/caaring-poster.png",
+      "title": "Formation Robotique et Programmation",
+      "bodyText": "- Animation d’ateliers pour enfants sur la **programmation et la robotique**.\n- Réparation de matériel audiovisuel dans les écoles publiques.",
+      "links": [],
+      "tags": ["Arduino", "Éducation", "Robots", "Pédagogie"]
+    }
+  ]
+}

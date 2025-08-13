@@ -1,0 +1,25 @@
+{
+  "education": [
+    {
+      "title": "Septembre 2024",
+      "cardTitle": "Diplôme de Technicien Spécialisé en Développement Digital - Web Full Stack",
+      "cardSubtitle": "OFPPT",
+      "cardDetailedText": "Formation approfondie en développement web full stack avec Laravel, React.js, bases de données, et méthodologies agiles.",
+      "icon": {
+        "src": "images/education/ofppt.png"
+      }
+    },
+    {
+      "title": "Septembre 2024",
+      "cardTitle": "Certificat de Formation Qualifiante",
+      "cardSubtitle": "Programme d’Innovation Entrepreneuriale",
+      "cardDetailedText": "Participation à un programme de formation axé sur l'entrepreneuriat et l'innovation technologique."
+    },
+    {
+      "title": "Juillet 2018",
+      "cardTitle": "Baccalauréat Expérimental",
+      "cardSubtitle": "Lycée Abu Baker Errazy",
+      "cardDetailedText": "Diplôme du secondaire en sciences expérimentales."
+    }
+  ]
+}

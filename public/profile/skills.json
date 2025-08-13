@@ -1,0 +1,84 @@
+{
+  "intro": "Passionné par l'apprentissage continu et les nouvelles technologies.\nVoici les principaux langages, frameworks, outils et plateformes que j'utilise dans mes projets :",
+  "skills": [
+    {
+      "title": "Langages & Bases de Données",
+      "items": [
+        {
+          "icon": "images/skills/js.png",
+          "title": "JavaScript"
+        },
+        {
+          "icon": "images/skills/php.png",
+          "title": "PHP"
+        },
+        {
+          "icon": "images/skills/python.png",
+          "title": "Python (POO)"
+        },
+        {
+          "icon": "images/skills/mysql.png",
+          "title": "MySQL"
+        },
+        {
+          "icon": "images/skills/mongodb.png",
+          "title": "MongoDB"
+        }
+      ]
+    },
+    {
+      "title": "Frameworks & Technologies",
+      "items": [
+        {
+          "icon": "images/skills/react.png",
+          "title": "React.js"
+        },
+        {
+          "icon": "images/skills/next.png",
+          "title": "Next.js"
+        },
+        {
+          "icon": "images/skills/laravel.png",
+          "title": "Laravel"
+        },
+        {
+          "icon": "images/skills/nodejs.png",
+          "title": "Node.js"
+        },
+        {
+          "icon": "images/skills/react-native.png",
+          "title": "React Native"
+        },
+        {
+          "icon": "images/skills/flutter.png",
+          "title": "Flutter"
+        }
+      ]
+    },
+    {
+      "title": "Outils & Plateformes",
+      "items": [
+        {
+          "icon": "images/skills/git.png",
+          "title": "Git / GitHub"
+        },
+        {
+          "icon": "images/skills/docker.png",
+          "title": "Docker"
+        },
+        {
+          "icon": "images/skills/clickup.png",
+          "title": "ClickUp"
+        },
+        {
+          "icon": "images/skills/uml.png",
+          "title": "UML"
+        },
+        {
+          "icon": "images/skills/agile.png",
+          "title": "Méthodologie Agile/Scrum"
+        }
+      ]
+    }
+  ]
+}
